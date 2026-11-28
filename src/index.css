@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  background: #010309;
+}
+
+body {
+  color: #d6e5f2;
+  font-family: monospace;
+}
+
+.app {
+  width: 100%;
+  max-width: 850px;
+  min-height: 100vh;
+  margin: auto;
+  background: #010309;
+  overflow: hidden;
+}
+
+.visual {
+  height: 68vh;
+  min-height: 470px;
+  max-height: 740px;
+  position: relative;
+  background: #02050b;
+  overflow: hidden;
+}
+
+.visual canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.timer {
+  position: absolute;
+  top: 13px;
+  right: 18px;
+  z-index: 2;
+  color: #d8bd80;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.stats {
+  position: absolute;
+  left: 12px;
+  bottom: 28px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #77899a;
+  font-size: 9px;
+  opacity: 0.8;
+}
+
+.file-name {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 9px 12px;
+  background: #080d17;
+  border-top: 1px solid #1c2634;
+  color: #c7d4e3;
+  font-size: 10px;
+}
+
+.fps {
+  position: absolute;
+  bottom: 9px;
+  right: 14px;
+  color: #c8a85d;
+  font-size: 9px;
+}
+
+.editor {
+  min-height: 32vh;
+  background: #080c14;
+  border-top: 1px solid #25303e;
+  overflow: hidden;
+}
+
+.editor-header {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 13px;
+  border-bottom: 1px solid #222b39;
+  color: #a8b8c9;
+  font-size: 10px;
+}
+
+.status {
+  color: #c5a45b;
+}
+
+.code-content {
+  padding: 8px 0 25px;
+  overflow: hidden;
+}
+
+.code-line {
+  display: flex;
+  min-height: 18px;
+  white-space: pre;
+  font-size: 10px;
+  line-height: 18px;
+}
+
+.line-number {
+  display: inline-block;
+  width: 39px;
+  flex-shrink: 0;
+  text-align: right;
+  padding-right: 12px;
+  color: #536174;
+  user-select: none;
+}
+
+.comment {
+  color: #647e91;
+}
+
+.keyword {
+  color: #c9a8e8;
+}
+
+.import {
+  color: #83c6c2;
+}
+
+.normal {
+  color: #c2d0dc;
+}
+
+@media (max-width: 550px) {
+  .visual {
+    height: 65vh;
+    min-height: 440px;
+  }
+
+  .code-line {
+    font-size: 9px;
+  }
+}
